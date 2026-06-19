@@ -1,0 +1,5 @@
+train: C:\TrainModelGroup\TrainModel\images\train\
+val: C:\TrainModelGroup\TrainModel\images\val\
+nc: 8
+names: ['Tanapong','Patcharapol','Kanatip','Phubadin','Natchanon','Kawin','Nattakit','Phatchariya']
+
